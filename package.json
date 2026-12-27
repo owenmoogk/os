@@ -1,7 +1,6 @@
 {
   "name": "owenmoogk.github.io-os",
   "homepage": "https://owenmoogk.github.io/os/",
-  "version": "0.1.0",
   "private": true,
   "scripts": {
     "start": "concurrently --kill-others \"less-watch-compiler src/less src/css main.less\" \"vite\"",
